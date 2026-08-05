@@ -42,3 +42,4 @@ src/
   the brief (Жылдыз Болотбековна, +996 709 000 757).
 - Colors, type, and spacing all live as CSS custom properties at the top of
   `src/index.css` — change the palette there and it cascades everywhere.
+# eco-bread
